@@ -1,5 +1,5 @@
 
-name: Pulse CI Tests
+name: Pulse CI Sami
 
 on:
   push:
